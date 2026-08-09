@@ -1,0 +1,7 @@
+{
+  "uuid": "gnome-wifi-quality@espiambat",
+  "name": "GNOME Wi-Fi Quality",
+  "description": "Shows Wi-Fi signal in dBm and periodic download performance in the GNOME top bar.",
+  "shell-version": ["49"],
+  "version": 1
+}
